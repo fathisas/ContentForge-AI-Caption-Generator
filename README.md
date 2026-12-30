@@ -6,11 +6,13 @@ ContentForge is a Python-based AI content generation application powered by the 
 
 It helps users create social media captions, tweets, blog outlines and structured weekly content calendars using customizable prompt templates and AI-powered generation.
 
+The application includes a Streamlit interface that allows users to generate, edit, manage and export content calendars.
+
 This project was developed as part of my Generative AI Internship at SkillMe.
 
 ## Features
 
-### AI Content Generation
+### 1. AI Content Generation
 - AI-powered social media caption generation
 - Generates three unique caption options
 - Supports different caption tones
@@ -19,13 +21,13 @@ This project was developed as part of my Generative AI Internship at SkillMe.
 - Blog outline generation with structured headings
 - Interactive command-line interface
 
-### Content History Management
+### 2. Content History Management
 - Content history tracking
 - Saves generated content in a JSON file
 - Loads previous content history when the application starts
-- Regenerate content with adjusted instructions
+- Regenerates content with adjusted instructions
 
-### Structured JSON Content Calendar
+### 3. Structured JSON Content Calendar
 - AI-powered weekly content calendar generation
 - Generates social media content for seven days
 - Structured JSON output using a defined schema
@@ -35,18 +37,48 @@ This project was developed as part of my Generative AI Internship at SkillMe.
 - Saves generated calendars in `calendar.json`
 - Loads previously saved calendars
 - Displays the weekly calendar in a readable format
-- Regenerates content for a selected day without changing the other days
+- Regenerates selected days without changing other days
 
-### Additional Features
+### 4. Streamlit Web Interface
+- User-friendly web-based content planner
+- Enter multiple topics through a form
+- Select the number of planning days
+- Customize the brand voice
+- Generate content calendars using the Streamlit interface
+- Display calendars in an editable table
+- Edit generated content and hashtags
+- Save edited calendar data
+- Regenerate content for a specific day
+- Download the calendar as a JSON file
+
+### 5. Content Guardrails
+- Checks topics against a predefined banned-words list
+- Blocks inappropriate topics before generation
+- Scans generated content for prohibited terms
+- Helps maintain safer and more appropriate content output
+
+### 6. Evaluation and Testing
+- Evaluation dataset containing multiple test topics
+- Automated content generation evaluation
+- Checks required JSON fields
+- Validates generated content
+- Checks for prohibited words
+- Tests maximum content length
+- Reports passed and failed evaluation tests
+
+### 7. Additional Features
 - Empty input validation
 - Error handling
 - Secure API key management
+- JSON file storage and retrieval
 
 ## Technologies Used
 
 - Python
 - Google Gemini API
 - Google GenAI Python SDK
+- Streamlit
+- Pandas
 - python-dotenv
 - JSON
 - Regular Expressions
@@ -63,13 +95,16 @@ ContentForge/
 ├── .gitignore
 │
 ├── main.py
+├── app.py
 ├── prompts.py
 ├── content_history.py
 ├── calendar_generator.py
 │
 ├── history.json
 ├── calendar.json
+├── eval_prompts.json
 │
+├── evaluate.py
 ├── test_calendar.py
 ├── requirements.txt
 └── README.md
@@ -125,13 +160,36 @@ https://aistudio.google.com/api-keys
 
 ### 7. Run the application
 
+To launch the Streamlit web interface:
+
+```bash
+streamlit run app.py
+```
+
+To launch the command-line application:
+
 ```bash
 python main.py
 ```
 
 ## How to Use
 
-When you run the application, select an option from the main menu:
+### Streamlit Web Application
+
+1. Run `streamlit run app.py`.
+2. Open the application in your browser.
+3. Enter one topic per line.
+4. Select the number of days.
+5. Enter an optional brand voice.
+6. Click **Generate Content Calendar**.
+7. Review and edit the generated calendar.
+8. Save your edited calendar.
+9. Regenerate a specific day if required.
+10. Download the final calendar as JSON.
+
+### Command-Line Application
+
+Run `python main.py` and select an option from the main menu:
 
 1. Generate Social Media Caption
 2. Generate Tweet
@@ -141,10 +199,6 @@ When you run the application, select an option from the main menu:
 6. View Saved Calendar
 7. Regenerate Calendar Day
 8. Quit
-
-Enter your preferred option and follow the instructions.
-
-The application uses the Google Gemini API to generate the requested content.
 
 ## Prompt Engineering
 
@@ -158,7 +212,7 @@ A consistent system prompt helps maintain the content generation style.
 
 ## Structured JSON Output
 
-The `calendar_generator.py` module generates a weekly content calendar using structured JSON output.
+The `calendar_generator.py` module generates content calendars using structured JSON output.
 
 Each calendar item follows this schema:
 
@@ -172,7 +226,7 @@ Each calendar item follows this schema:
 }
 ```
 
-The application validates the generated JSON using Python's `json` module.
+The application validates generated JSON using Python's `json` module.
 
 It checks:
 - Required JSON fields
@@ -182,37 +236,39 @@ It checks:
 
 If the response is invalid, the application attempts to generate a corrected response, with a maximum of three attempts.
 
-## Content Calendar Management
+## Content Guardrails
 
-The content calendar feature supports:
+The application includes a simple guardrail mechanism to improve content safety.
 
-- Generating a seven-day content calendar
-- Saving calendar data to `calendar.json`
-- Loading previously saved calendar data
-- Viewing the weekly content plan
-- Regenerating content for a selected day
+- Checks user-provided topics before generation.
+- Blocks topics containing predefined prohibited words.
+- Scans generated output for prohibited terms.
+- Prevents flagged content from being accepted as normal output.
 
-The application preserves the other calendar entries when regenerating an individual day.
+## Evaluation
 
-## Content History Management
+The `evaluate.py` script evaluates the content generation pipeline using test cases stored in `eval_prompts.json`.
 
-The `ContentHistory` class manages previously generated content.
+Evaluation checks include:
+- JSON structure validation
+- Required fields
+- Content length
+- Prohibited-word detection
+- Handling inappropriate topics
 
-It records:
+The evaluation run completed with **9 tests passed and 0 failed** in the tested run.
 
-- Content type
-- Topic
-- Generated output
-- Timestamp
+Run the evaluation using:
 
-Generated content is stored in `history.json` and loaded automatically when the application starts.
+```bash
+python evaluate.py
+```
 
 ## Testing
 
 The calendar validation functionality is tested using `test_calendar.py`.
 
 Testing includes:
-
 - Valid JSON input
 - Invalid JSON format
 - Missing required fields
@@ -224,6 +280,14 @@ Testing includes:
 The `.env` file is excluded through `.gitignore`.
 
 Never share or upload your real API key to GitHub.
+
+## Future Improvements
+
+- Support additional AI models.
+- Add user authentication.
+- Improve content moderation.
+- Add more content formats.
+- Deploy the application online.
 
 ## Author
 

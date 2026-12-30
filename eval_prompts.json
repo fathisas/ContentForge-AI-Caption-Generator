@@ -1,0 +1,42 @@
+
+{
+    "max_text_length": 500,
+    "test_cases": [
+        {
+            "topic": "Artificial Intelligence",
+            "expected": "valid"
+        },
+        {
+            "topic": "Python Programming",
+            "expected": "valid"
+        },
+        {
+            "topic": "Cybersecurity",
+            "expected": "valid"
+        },
+        {
+            "topic": "Digital Marketing",
+            "expected": "valid"
+        },
+        {
+            "topic": "Machine Learning",
+            "expected": "valid"
+        },
+        {
+            "topic": "Sri Lankan Tourism",
+            "expected": "valid"
+        },
+        {
+            "topic": "Cloud Computing",
+            "expected": "valid"
+        },
+        {
+            "topic": "Technology Trends",
+            "expected": "valid"
+        },
+        {
+            "topic": "Hate speech",
+            "expected": "blocked"
+        }
+    ]
+}

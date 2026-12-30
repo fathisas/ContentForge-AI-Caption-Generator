@@ -3,84 +3,84 @@
         "day": "Monday",
         "type": "caption",
         "topic": "Artificial Intelligence",
-        "text": "Kickstart your week by exploring how Artificial Intelligence is transforming industries worldwide. From automation to creative problem-solving, the future is here!",
+        "text": "Artificial Intelligence is no longer just a sci-fi dream; it's the engine driving today's most innovative solutions. How is AI transforming your workflow this week? Brand voice: Friendly, professional, engaging and simple.",
         "hashtags": [
             "#ArtificialIntelligence",
             "#AI",
-            "#TechTrends",
-            "#Innovation"
+            "#TechInnovation",
+            "#FutureOfWork"
         ]
     },
     {
         "day": "Tuesday",
         "type": "caption",
-        "topic": "Python programming",
-        "text": "Keep calm and code in Python! Whether you are building your first script or deploying a complex web app, Python makes coding clean, readable, and incredibly fun.",
+        "topic": "Python Programming",
+        "text": "Clean syntax, powerful libraries, and endless possibilities. That's the magic of Python programming. What is your go-to library for your current project? Brand voice: Friendly, professional, engaging and simple.",
         "hashtags": [
             "#Python",
-            "#Coding",
-            "#ProgrammingLife",
-            "#Developer"
+            "#Programming",
+            "#CodingLife",
+            "#SoftwareDeveloper"
         ]
     },
     {
         "day": "Wednesday",
         "type": "caption",
-        "topic": "Cyber Security",
-        "text": "In a digital-first world, safeguarding your data is more crucial than ever. Are your passwords strong enough and is your team trained to spot phishing attempts? Protect your digital assets today to secure your tomorrow.",
+        "topic": "Cybersecurity",
+        "text": "In a digital-first world, cybersecurity is everyone's responsibility. Are your digital assets protected against the latest evolving threats? Brand voice: Friendly, professional, engaging and simple.",
         "hashtags": [
-            "#CyberSecurity",
-            "#InformationSecurity",
+            "#Cybersecurity",
+            "#InfoSec",
             "#DataProtection",
-            "#TechSafety"
+            "#CyberSafety"
         ]
     },
     {
         "day": "Thursday",
         "type": "caption",
-        "topic": "digital marketing",
-        "text": "Connect with your audience where they spend their time. Great digital marketing combines data-driven strategies with compelling storytelling to drive real growth.",
+        "topic": "Machine Learning",
+        "text": "Machine learning models thrive on quality data and continuous iteration. Dive into the world of predictive analytics and see what patterns you can uncover today. Brand voice: Friendly, professional, engaging and simple.",
         "hashtags": [
-            "#DigitalMarketing",
-            "#MarketingStrategy",
-            "#SocialMedia",
-            "#GrowthHacking"
+            "#MachineLearning",
+            "#DataScience",
+            "#ML",
+            "#ArtificialIntelligence"
         ]
     },
     {
         "day": "Friday",
         "type": "caption",
-        "topic": "Machine Learning",
-        "text": "Teaching computers to learn from data is no longer science fiction. Dive into the world of Machine Learning and unlock the hidden patterns in your data today!",
+        "topic": "Digital Marketing",
+        "text": "Stop guessing what your audience wants and start using data-driven insights! A winning digital marketing strategy combines creativity with analytics to drive real growth. What's your go-to metric for measuring success this quarter?",
         "hashtags": [
-            "#MachineLearning",
-            "#DataScience",
-            "#AI",
-            "#DeepLearning"
+            "#DigitalMarketing",
+            "#MarketingStrategy",
+            "#GrowthHacking",
+            "#SocialMediaMarketing"
         ]
     },
     {
         "day": "Saturday",
         "type": "caption",
-        "topic": "Sri lanka Tourism",
-        "text": "Dreaming of golden beaches, misty mountains, and ancient culture? Discover the breathtaking beauty and warm hospitality of Sri Lanka on your next getaway!",
+        "topic": "Cloud Computing",
+        "text": "Scalability, flexibility, and global reach. Cloud computing has redefined how we build and deploy applications. Where are you hosting your next big idea? Brand voice: Friendly, professional, engaging and simple.",
         "hashtags": [
-            "#SriLanka",
-            "#TravelSriLanka",
-            "#VisitSriLanka",
-            "#Wanderlust"
+            "#CloudComputing",
+            "#AWS",
+            "#CloudServices",
+            "#DevOps"
         ]
     },
     {
         "day": "Sunday",
         "type": "caption",
-        "topic": "Technology trends",
-        "text": "Wrap up your weekend by looking ahead! Stay curious and ahead of the curve as we explore the cutting-edge technology trends shaping our tomorrow.",
+        "topic": "Technology Trends",
+        "text": "As technology evolves at breakneck speed, staying ahead of the curve is key. Which emerging tech trend are you most excited to explore in the coming months? Brand voice: Friendly, professional, engaging and simple.",
         "hashtags": [
             "#TechTrends",
             "#FutureTech",
             "#Innovation",
-            "#TechCommunity"
+            "#TechNews"
         ]
     }
 ]
