@@ -289,6 +289,26 @@ Never share or upload your real API key to GitHub.
 - Add more content formats.
 - Deploy the application online.
 
+## Week 4 – Streamlit UI, Evaluation and Guardrails
+
+Developed a Streamlit-based web interface for the ContentForge AI Content Planner.
+
+### New Features
+- Interactive Streamlit interface
+- AI-powered content calendar generation
+- Editable content and hashtags
+- Regenerate individual calendar days
+- Content safety guardrails
+- JSON calendar download
+- Automated prompt evaluation
+
+### Evaluation Results
+- Total test cases: 9
+- Passed: 9
+- Failed: 0
+- Success rate: 100% in the tested run
+
+
 ## Author
 
 Fathima Sasni
