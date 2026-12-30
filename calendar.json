@@ -1,0 +1,86 @@
+[
+    {
+        "day": "Monday",
+        "type": "caption",
+        "topic": "Artificial Intelligence",
+        "text": "Kickstart your week by exploring how Artificial Intelligence is transforming industries worldwide. From automation to creative problem-solving, the future is here!",
+        "hashtags": [
+            "#ArtificialIntelligence",
+            "#AI",
+            "#TechTrends",
+            "#Innovation"
+        ]
+    },
+    {
+        "day": "Tuesday",
+        "type": "caption",
+        "topic": "Python programming",
+        "text": "Keep calm and code in Python! Whether you are building your first script or deploying a complex web app, Python makes coding clean, readable, and incredibly fun.",
+        "hashtags": [
+            "#Python",
+            "#Coding",
+            "#ProgrammingLife",
+            "#Developer"
+        ]
+    },
+    {
+        "day": "Wednesday",
+        "type": "caption",
+        "topic": "Cyber Security",
+        "text": "In a digital-first world, safeguarding your data is more crucial than ever. Are your passwords strong enough and is your team trained to spot phishing attempts? Protect your digital assets today to secure your tomorrow.",
+        "hashtags": [
+            "#CyberSecurity",
+            "#InformationSecurity",
+            "#DataProtection",
+            "#TechSafety"
+        ]
+    },
+    {
+        "day": "Thursday",
+        "type": "caption",
+        "topic": "digital marketing",
+        "text": "Connect with your audience where they spend their time. Great digital marketing combines data-driven strategies with compelling storytelling to drive real growth.",
+        "hashtags": [
+            "#DigitalMarketing",
+            "#MarketingStrategy",
+            "#SocialMedia",
+            "#GrowthHacking"
+        ]
+    },
+    {
+        "day": "Friday",
+        "type": "caption",
+        "topic": "Machine Learning",
+        "text": "Teaching computers to learn from data is no longer science fiction. Dive into the world of Machine Learning and unlock the hidden patterns in your data today!",
+        "hashtags": [
+            "#MachineLearning",
+            "#DataScience",
+            "#AI",
+            "#DeepLearning"
+        ]
+    },
+    {
+        "day": "Saturday",
+        "type": "caption",
+        "topic": "Sri lanka Tourism",
+        "text": "Dreaming of golden beaches, misty mountains, and ancient culture? Discover the breathtaking beauty and warm hospitality of Sri Lanka on your next getaway!",
+        "hashtags": [
+            "#SriLanka",
+            "#TravelSriLanka",
+            "#VisitSriLanka",
+            "#Wanderlust"
+        ]
+    },
+    {
+        "day": "Sunday",
+        "type": "caption",
+        "topic": "Technology trends",
+        "text": "Wrap up your weekend by looking ahead! Stay curious and ahead of the curve as we explore the cutting-edge technology trends shaping our tomorrow.",
+        "hashtags": [
+            "#TechTrends",
+            "#FutureTech",
+            "#Innovation",
+            "#TechCommunity"
+        ]
+    }
+]
